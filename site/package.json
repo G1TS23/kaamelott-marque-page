@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@testing-library/svelte": "^5.4.2",
     "@types/node": "^26.6.11",
